@@ -1,0 +1,329 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1752843748537
+  modified: 1752843748537
+  description: ""
+collection:
+  - name: Vold Med
+    meta:
+      id: fld_0197d93b87f7440dac1c7fd5c48bba1a
+      created: 1754071279216
+      modified: 1754280517836
+      sortKey: -1754071279216
+      description: ""
+    environment:
+      token:
+        berer: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJqZXNzaWNhLmZlcm5hbmRlekB2b2xsLm1lZCIsImlzcyI6InZvbGwgbWVkIiwiaWQiOjEsImV4cCI6MTc1NDI4NzY5Mn0.gFZpEXWvkyiYd1I4wuMRJqiP6xrrrOlbwAbTfEFYPKA
+      "": ""
+  - name: Foro
+    meta:
+      id: fld_eff5dd9d863542fc9b3f3f63094c23c3
+      created: 1754964428760
+      modified: 1755209742161
+      sortKey: -1754964428760
+      description: ""
+    children:
+      - name: Cursos
+        meta:
+          id: fld_740bfff0d1f64dd4970726db2c95294b
+          created: 1755209516628
+          modified: 1755209516628
+          sortKey: -1755209516628
+          description: ""
+        children:
+          - url: http://localhost:8080/cursos
+            name: Registrar Curso
+            meta:
+              id: req_936d27cf75ab411383cbcfc89bc8f6b1
+              created: 1754964480961
+              modified: 1755209556329
+              isPrivate: false
+              description: ""
+              sortKey: -1755209521085
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nombre":"Python",
+                	"categoria":"Programacion"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.2.0
+            authentication:
+              type: bearer
+              token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJBcGlfRm9ybyIsInN1YiI6ImRhdmlkQGZvcm8uY29tIiwiZXhwIjoxNzU1MjE2Njg5fQ.bHeDcmsDvkbAbK5LyipxKVEEb7AIdzeRo8LuHzaS6d8
+              disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/cursos
+            name: Listar Curso
+            meta:
+              id: req_6dabc9edc6154f62a878c50a450c093c
+              created: 1755182129103
+              modified: 1755209885544
+              isPrivate: false
+              description: ""
+              sortKey: -1755209521035
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.2.0
+            authentication:
+              type: bearer
+              token: "{{ _['\"berer\"'].berer }}"
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Topicos
+        meta:
+          id: fld_706017109eac4d789eb013120b6d667d
+          created: 1755209683468
+          modified: 1755209687579
+          sortKey: -1755209516678
+          description: ""
+        children:
+          - url: http://localhost:8080/topicos
+            name: Listar Topicos
+            meta:
+              id: req_37a319c6e00e4146b1dc0d5c35a3352c
+              created: 1755209689839
+              modified: 1755209873571
+              isPrivate: false
+              description: ""
+              sortKey: -1755209689839
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.2.0
+            authentication:
+              type: bearer
+              token: "{{ _['\"berer\"'].berer }}"
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/topicos
+            name: Registrar topicos
+            meta:
+              id: req_e547eac8c15041aea07f21e109923af8
+              created: 1755209916033
+              modified: 1755268556371
+              isPrivate: false
+              description: ""
+              sortKey: -1755209916033
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"titulo":"prueba",
+                	"mensaje":"mensaje prueba",
+                	"autor":"david",
+                	"curso":"java"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.2.0
+            authentication:
+              type: bearer
+              token: "{{ _['\"berer\"'].berer }}"
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Respuesta
+        meta:
+          id: fld_03738788834a4cceb5b9c222a9180a29
+          created: 1755271418096
+          modified: 1755271430679
+          sortKey: -1755209516703
+          description: ""
+        children:
+          - url: http://localhost:8080/respuestas
+            name: Registrar respuesta
+            meta:
+              id: req_cc39c514d8094d83a044f6736bdc0d6c
+              created: 1755272522735
+              modified: 1755272922200
+              isPrivate: false
+              description: ""
+              sortKey: -1755272522735
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"mensaje":"hola",
+                	"topico_id":"1",
+                	"autor_id":"1"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.2.0
+            authentication:
+              type: bearer
+              token: "{{ _['\"berer\"'].berer }}"
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Usuarios
+        meta:
+          id: fld_2759467a5d6e45a5812e97d764f87d8c
+          created: 1755273945910
+          modified: 1755275085670
+          sortKey: -1755209516715.5
+          description: ""
+        children:
+          - url: http://localhost:8080/usuarios
+            name: Registrar Usuarios
+            meta:
+              id: req_9d0aba358ab8466cbe1e5d9206a3393a
+              created: 1755273950696
+              modified: 1755274123120
+              isPrivate: false
+              description: ""
+              sortKey: -1755273950696
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"name":"santiago",
+                	"email":"santiago@gmail.com",
+                	"password":"456789"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.2.0
+            authentication:
+              type: bearer
+              token: "{{ _['\"berer\"'].berer }}"
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/usuarios
+            name: Listar Usuarios
+            meta:
+              id: req_84e1439c99484bccb40cded06fd95eb0
+              created: 1755274112262
+              modified: 1755274127153
+              isPrivate: false
+              description: ""
+              sortKey: -1755273236715.5
+            method: GET
+            body:
+              mimeType: application/json
+              text: ""
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.2.0
+            authentication:
+              type: bearer
+              token: "{{ _['\"berer\"'].berer }}"
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - url: http://localhost:8080/login
+        name: login
+        meta:
+          id: req_16d5f4fd498e42ebb859ee00cd6de9fa
+          created: 1755081802246
+          modified: 1755209527106
+          isPrivate: false
+          description: ""
+          sortKey: -1755209516728
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"email":"david@foro.com",
+            	"password":"123456"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/11.2.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1752843848196
+    modified: 1753669621528
+  cookies:
+    - key: JSESSIONID
+      value: EE4B582DE7949D48F3B12E3743C02CFC
+      domain: localhost
+      path: /
+      httpOnly: true
+      hostOnly: true
+      creation: 2025-07-28T02:27:01.527Z
+      lastAccessed: 2025-07-28T02:27:01.527Z
+      id: 5db73212-e705-4d00-8607-e857e996350f
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1752843848086
+    modified: 1755268426277
+    isPrivate: false
+  data:
+    '"berer"':
+      berer: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJBcGlfRm9ybyIsInN1YiI6ImRhdmlkQGZvcm8uY29tIiwiZXhwIjoxNzU1Mjc1NjEwfQ.lfo5opuzMK4ZqDw39fyzRnmNDWssYsZisas95-w4P98
